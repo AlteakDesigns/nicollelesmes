@@ -3148,3 +3148,38 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     .cs-hero-tr .cs-hero-texto { position: static; padding: 22px 0 0 0; }
 }
 @media (max-width: 900px) { .cs-hero-ondara img { -webkit-mask-image: linear-gradient(to right, transparent 0, #000 30%); mask-image: linear-gradient(to right, transparent 0, #000 30%); } }
+
+/* ===== Portadas de proyecto: misma estructura para todas (título a la izquierda, foto limpia a la derecha) ===== */
+.seccion .cs-hero { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: center; aspect-ratio: auto; height: auto;
+    background: none; overflow: visible; margin-bottom: 80px; position: relative; }
+.seccion .cs-hero::after, .seccion .cs-hero::before { display: none; }
+.seccion .cs-hero > img, .seccion .cs-hero > video { grid-column: 2; grid-row: 1; position: static; width: 100%; height: auto; aspect-ratio: 4/3;
+    object-fit: cover; object-position: 50% 50%; display: block; -webkit-mask-image: none; mask-image: none; background: #1a1a1a; }
+.seccion .cs-hero .cs-hero-texto { grid-column: 1; grid-row: 1; position: static; padding: 0; }
+.seccion .cs-hero h1 { font-size: clamp(2.4rem, 4.6vw, 4.2rem); line-height: 1; margin: 0 0 14px 0; color: #fff; }
+.seccion .cs-hero .cs-hero-texto > p:not(.cs-hero-premio) { color: #aaa; font-size: 1.05rem; margin: 0; }
+.seccion .cs-hero .cs-hero-premio { background: none; margin-bottom: 18px; }
+.seccion .cs-hero .btn-sonido { right: 14px; bottom: 14px; }
+@media (max-width: 900px) {
+    .seccion .cs-hero { grid-template-columns: 1fr; gap: 22px; margin-bottom: 50px; }
+    .seccion .cs-hero > img, .seccion .cs-hero > video { grid-column: 1; grid-row: 1; }
+    .seccion .cs-hero .cs-hero-texto { grid-column: 1; grid-row: 2; }
+    .seccion .cs-hero .btn-sonido { bottom: auto; top: calc((100vw - 10%) * 0.75 - 54px); }
+}
+
+/* Experiencia y Proyectos: Ondara destacada a dos columnas */
+.contenedor-galeria .proyecto-destacado { grid-column: 1 / -1; }
+.contenedor-galeria .proyecto-destacado img { aspect-ratio: 21/9; }
+
+/* Método: las láminas del PDF tal cual, una debajo de otra */
+.metodo { width: calc(min(1200px, 100%) - 10%); margin: 0 auto 60px auto; }
+.metodo-pasos { list-style: none; padding: 0; margin: 0 0 70px 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; counter-reset: paso; }
+.metodo-pasos li { counter-increment: paso; border-top: 1px solid #2c2c2c; padding-top: 14px; color: #aaa; font-size: 0.92rem; line-height: 1.55; }
+.metodo-pasos li::before { content: "0" counter(paso); display: block; color: #7a7a7a; font-size: 1.5rem; font-weight: 300; margin-bottom: 6px; }
+.metodo-pasos li strong { display: block; color: #fff; font-weight: 400; margin-bottom: 4px; }
+@media (max-width: 900px) { .metodo-pasos { grid-template-columns: 1fr 1fr; } }
+.metodo-lamina { margin: 0 0 56px 0; }
+.metodo-lamina figcaption { display: flex; gap: 14px; align-items: baseline; color: #999; font-size: 0.8rem; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px; }
+.metodo-num { color: #fff; font-size: 0.8rem; }
+.metodo-lamina img { width: 100%; height: auto; aspect-ratio: 16/9; display: block; background: #fff; box-shadow: 0 20px 50px rgba(0,0,0,0.35); }
+.metodo-lamina .img-zoom:hover { transform: none; }

@@ -23,15 +23,22 @@ function cambiarIdioma(idioma) {
 // Variable para memorizar la posición en la galería
 let posicionScrollProyectos = 0;
 
+// Sección de la que cuelga un proyecto: Experiencia o Proyectos (según dónde esté su tarjeta)
+function listaDeProyecto(id) {
+    const tarjeta = document.querySelector(`.contenedor-galeria [onclick*="verProyecto('${id}')"]`);
+    const seccion = tarjeta ? tarjeta.closest('.seccion') : null;
+    return seccion ? seccion.id : null;
+}
+
 // Navegación entre secciones
 function mostrarSeccion(id, subirArriba = true) {
     // Marca en el menú la sección activa (los proyectos cuentan como Galería)
     try {
-        const esProyecto = !!document.querySelector(`[onclick*="verProyecto('${id}')"]`);
+        const lista = listaDeProyecto(id);
         document.querySelectorAll('#menu a').forEach(a => {
             const m = (a.getAttribute('onclick') || '').match(/mostrarSeccion\('([^']+)'\)/);
             const destino = m ? m[1] : null;
-            a.classList.toggle('activo', destino === id || (esProyecto && destino === 'proyectos'));
+            a.classList.toggle('activo', destino === id || (lista && destino === lista));
         });
     } catch (e) {}
 
@@ -83,10 +90,10 @@ window.addEventListener('popstate', function (e) {
     if (!e.state && !location.hash.slice(1)) return;
     const destino = (e.state && e.state.id) || location.hash.slice(1) || 'bienvenida';
     if (!esSeccionValida(destino)) return;
-    const veniaDeProyecto = !!document.querySelector(`[onclick*="verProyecto('${seccionAnterior}')"]`);
+    const listaAnterior = listaDeProyecto(seccionAnterior);
     navegandoConHistorial = true;
-    if (destino === 'proyectos' && veniaDeProyecto) {
-        mostrarSeccion('proyectos', false);
+    if (listaAnterior && destino === listaAnterior) {
+        mostrarSeccion(destino, false);
         window.scrollTo({ top: posicionScrollProyectos, behavior: 'instant' });
     } else {
         mostrarSeccion(destino);
@@ -111,8 +118,8 @@ function cerrarProyecto() {
     // 1. Bloquea el salto hacia arriba del botón volver
     if (window.event) window.event.preventDefault();
 
-    // 2. Muestra la galería pero le dice que NO suba al tope
-    mostrarSeccion('proyectos', false);
+    // 2. Vuelve a su lista (Experiencia o Proyectos) sin subir al tope
+    mostrarSeccion(listaDeProyecto(seccionAnterior) || 'proyectos', false);
     
     // 3. Te devuelve exactamente a la posición guardada
     window.scrollTo({
