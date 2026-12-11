@@ -3388,3 +3388,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .cs-hero-diptico .cs-diptico img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; display: block; position: static; -webkit-mask-image: none; mask-image: none; }
 .cs-hero-diptico .cs-diptico .img-zoom:hover { transform: none; filter: brightness(1.05); }
 @media (max-width: 900px) { .cs-hero-diptico .cs-diptico { gap: 6px; } }
+.cs-hero-diptico .cs-diptico-uno { grid-template-columns: 1fr; }
+.cs-hero-diptico .cs-diptico-uno img { aspect-ratio: 1.6/1; }
+.cs-par-giralia { align-self: center; }
+.cs-par-giralia img { aspect-ratio: 4/5; }
+.cs-par-dior-caja { margin: 0 0 120px 0; }
+.cs-par-dior-caja img { aspect-ratio: 4/5; }
