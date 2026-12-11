@@ -3438,3 +3438,5 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     font-family: "Bodoni Moda", Georgia, serif; font-weight: 400; letter-spacing: -0.01em; }
 .contenedor-galeria .info-overlay h3 { letter-spacing: 2px; }
 #contacto h1, #portafolio h1 { font-family: "Bodoni Moda", Georgia, serif; font-weight: 400; letter-spacing: -0.01em; }
+/* Los textos ES/EN heredan la tipografía de su título (si no, la regla general * les ponía la letra de texto) */
+.es, .en { font-family: inherit; }
