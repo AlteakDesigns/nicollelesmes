@@ -135,6 +135,37 @@
                 </figure>
             </section>
 
+                        <!-- TRABAJOS DESTACADOS -->
+            <section class="ab-dest">
+                <div class="ab-dest-cab"><h2><span class="es">Trabajos destacados</span><span class="en">Selected work</span></h2><a href="#" onclick="mostrarSeccion('proyectos'); return false;"><span class="es">Ver todos los proyectos →</span><span class="en">See all projects →</span></a></div>
+                <div class="ab-dest-grid">
+                    <a href="#" class="ab-dest-item" onclick="verProyecto('ondara'); return false;">
+                        <img src="img/portada_ondara.webp" alt="" loading="lazy">
+                        <span class="ab-dest-eti"><span class="es">Premio LIT 2026</span><span class="en">LIT Award 2026</span></span>
+                        <strong>Ondara</strong>
+                        <span class="ab-dest-desc"><span class="es">Lámpara paramétrica impresa en 3D</span><span class="en">Parametric 3D-printed lamp</span></span>
+                    </a>
+                    <a href="#" class="ab-dest-item" onclick="verProyecto('dior'); return false;">
+                        <img src="img/portada_dior_a.webp" alt="" loading="lazy">
+                        <span class="ab-dest-eti"><span class="es">Concepto aprobado por la marca</span><span class="en">Concept approved by the brand</span></span>
+                        <strong>Dior's Embrace</strong>
+                        <span class="ab-dest-desc"><span class="es">Regalo de lujo hecho con residuos de la Maison</span><span class="en">Luxury gift made from the Maison’s own waste</span></span>
+                    </a>
+                    <a href="#" class="ab-dest-item" onclick="verProyecto('alegriab'); return false;">
+                        <img src="img/ab_perla_taller.webp" alt="" loading="lazy">
+                        <span class="ab-dest-eti"><span class="es">Joyería fina en oro</span><span class="en">Fine gold jewellery</span></span>
+                        <strong>AlegríaB</strong>
+                        <span class="ab-dest-desc"><span class="es">Del modelo en Rhino a la pieza fundida</span><span class="en">From Rhino model to cast piece</span></span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- MARCAS -->
+            <section class="ab-marcas">
+                <p><span class="es">He trabajado con</span><span class="en">I’ve worked with</span></p>
+                <ul><li>Parfums Christian Dior</li><li>Old Jeffrey</li><li>AlegríaB</li><li>María Torné</li><li>Quimbaya</li><li>LIT Lighting Design Awards</li></ul>
+            </section>
+
             <!-- TRAYECTORIA compacta: experiencia en una línea, formación al lado y herramientas como etiquetas -->
             <section class="ab-trayectoria" id="trayectoria">
                 <div class="ab-t-grid">
@@ -398,8 +429,8 @@
         </div>
 
         <!-- PORTADA: el vídeo de la luz reaccionando al sonido -->
-        <header class="cs-hero">
-            <video src="videos/nemyx_loop.mp4" data-completo="videos/nemyx_completo.mp4" poster="img/nemyx_loop_poster.jpg" onclick="abrirVideo(this)" class="video-zoom" data-autoplay muted loop playsinline preload="none" aria-label="Gafas NEMYX con la tira LED latiendo al ritmo de la música"></video>
+        <header class="cs-hero cs-hero-diptico">
+            <div class="cs-diptico cs-diptico-uno"><video src="videos/nemyx_loop.mp4" data-completo="videos/nemyx_completo.mp4" poster="img/nemyx_loop_poster.jpg" onclick="abrirVideo(this)" class="video-zoom" data-autoplay muted loop playsinline preload="none" aria-label="Gafas NEMYX con la tira LED latiendo al ritmo de la música"></video></div>
             <div class="cs-hero-texto">
                 <p class="cs-hero-eti"><span class="es">Accesorios · 2026</span><span class="en">Accessories · 2026</span></p>
                 <h1>NEMYX</h1>
@@ -512,6 +543,11 @@
             <img src="img/nemyx_lateral.webp" alt="Gafas NEMYX de perfil en estudio, con la tira LED y la caja de la electrónica" onclick="abrirFoto(this)" class="img-zoom" loading="lazy">
         </figure>
 
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>60</strong><span><span class="es">LED programados para reaccionar al sonido</span><span class="en">LEDs programmed to react to sound</span></span></li><li><strong>3D</strong><span><span class="es">del prototipo a mano al escaneo y la impresión en TPU</span><span class="en">from hand-made prototype to scan and TPU print</span></span></li><li><strong>1</strong><span><span class="es">montura Ray-Ban reutilizada como base</span><span class="en">repurposed Ray-Ban frame as the base</span></span></li></ul>
+        </section>
+
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('soleris'); return false;">
             <span class="cs-sig-texto">
@@ -623,6 +659,11 @@
             <div class="cs-galeria-1"><figure><img src="img/ab_facetado_vistas.webp" alt="Renders técnicos del colgante facetado: interior, tapa calada y vistas cerradas" onclick="abrirFoto(this)" class="img-zoom" loading="lazy"><figcaption><span class="es">Interior, tapa calada y vistas técnicas</span><span class="en">Interior, openwork lid and technical views</span></figcaption></figure></div>
             <p class="cs-nota"><span class="es">Renders en oro pulido de las vistas técnicas y del colgante abierto y cerrado, para validar el diseño antes de fabricar.</span><span class="en">Polished gold renders of the technical views and the pendant open and closed, to validate the design before production.</span></p>
         </div>
+
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>3</strong><span><span class="es">piezas de joyería fina modeladas para fundición</span><span class="en">fine jewellery pieces modelled for casting</span></span></li><li><strong><span class="es">Oro</span><span class="en">Gold</span></strong><span><span class="es">perlas y diamantes, del render a la pieza fabricada</span><span class="en">pearls and diamonds, from render to finished piece</span></span></li><li><strong><span class="es">Resina</span><span class="en">Resin</span></strong><span><span class="es">prototipos impresos para validar antes de fundir</span><span class="en">printed prototypes to validate before casting</span></span></li></ul>
+        </section>
 
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('napoli'); return false;">
@@ -782,8 +823,8 @@
         </div>
 
         <!-- PORTADA A TODO ANCHO -->
-        <header class="cs-hero">
-            <img src="img/amma12.webp" alt="Sistema AMMA: bolso eje, portabebé y crossbody sobre pedestales" loading="lazy" decoding="async">
+        <header class="cs-hero cs-hero-diptico">
+            <div class="cs-diptico cs-diptico-uno"><img src="img/portada_amma.webp" alt="Sistema AMMA: bolso eje, portabebé y crossbody sobre pedestales" onclick="abrirFoto(this)" class="img-zoom" decoding="async"></div>
             <div class="cs-hero-texto">
                 <p class="cs-hero-eti"><span class="es">Soft goods · 2026</span><span class="en">Soft goods · 2026</span></p>
                 <h1>AMMA</h1>
@@ -962,6 +1003,11 @@
             <img src="img/amma2.webp" alt="Pareja paseando por la ciudad con el portabebé y el bolso AMMA" onclick="abrirFoto(this)" class="img-zoom" loading="lazy" style="object-position: 50% 40%;">
         </figure>
 
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong><span class="es">3 en 1</span><span class="en">3 in 1</span></strong><span><span class="es">portabebé, mochila infantil y bolso</span><span class="en">baby carrier, toddler backpack and bag</span></span></li><li><strong>0–4</strong><span><span class="es">años de uso: el sistema crece con el niño</span><span class="en">years of use: the system grows with the child</span></span></li><li><strong>82 %</strong><span><span class="es">de cuidadores señala el cansancio como mayor estrés</span><span class="en">of caregivers name tiredness as the main stress</span></span></li></ul>
+        </section>
+
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('nemyx'); return false;">
             <span class="cs-sig-texto">
@@ -991,8 +1037,8 @@
         </div>
 
         <!-- PORTADA: la lámpara entera a la derecha, fundida con el negro -->
-        <header class="cs-hero">
-            <img src="img/ondara_final.webp" alt="Lámpara ONDARA encendida en luz cálida sobre una mesa blanca, ante una pared oscura" loading="lazy" decoding="async">
+        <header class="cs-hero cs-hero-diptico">
+            <div class="cs-diptico cs-diptico-uno"><img src="img/portada_ondara.webp" alt="Lámpara ONDARA encendida en luz cálida sobre una mesa blanca, ante una pared oscura" onclick="abrirFoto(this)" class="img-zoom" decoding="async"></div>
             <div class="cs-hero-texto">
                 <p class="cs-hero-eti"><span class="es">Iluminación · 2025</span><span class="en">Lighting · 2025</span></p>
                 <p class="cs-hero-premio"><span class="es">Ganadora · LIT Lighting Design Awards 2026</span><span class="en">Winner · LIT Lighting Design Awards 2026</span></p>
@@ -1137,6 +1183,11 @@
             <img src="img/ondara_principal.webp" alt="ONDARA encendida en luz cálida sobre una mesa blanca, ante un fondo gris oscuro" onclick="abrirFoto(this)" class="img-zoom" loading="lazy">
         </figure>
 
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>2026</strong><span><span class="es">Ganadora de los LIT Lighting Design Awards · Mood Lighting</span><span class="en">Winner, LIT Lighting Design Awards · Mood Lighting</span></span></li><li><strong>5</strong><span><span class="es">pasos de montaje a presión, sin tornillos ni pegamento</span><span class="en">snap-fit assembly steps, no screws or glue</span></span></li><li><strong>1</strong><span><span class="es">sola pantalla para todos los colores (LED RGBW 4,8 W)</span><span class="en">single shade for every colour (4.8 W RGBW LED)</span></span></li></ul>
+        </section>
+
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('amma'); return false;">
             <span class="cs-sig-texto">
@@ -1166,8 +1217,8 @@
         </div>
 
         <!-- PORTADA -->
-        <header class="cs-hero">
-            <img src="img/naya_hero.webp" alt="Los cuatro pendientes de la colección NAYA expuestos sobre soportes de metacrilato" loading="lazy" decoding="async">
+        <header class="cs-hero cs-hero-diptico">
+            <div class="cs-diptico cs-diptico-uno"><img src="img/portada_naya.webp" alt="Los cuatro pendientes de la colección NAYA expuestos sobre soportes de metacrilato" onclick="abrirFoto(this)" class="img-zoom" decoding="async"></div>
             <div class="cs-hero-texto">
                 <p class="cs-hero-eti"><span class="es">Joyería · 2025</span><span class="en">Jewellery · 2025</span></p>
                 <h1>Naya</h1>
@@ -1241,6 +1292,11 @@
                 <img src="img/naya_bn2.webp" alt="Retrato en blanco y negro con pendiente NAYA de rosas en horizontal" onclick="abrirFoto(this)" class="img-zoom" loading="lazy">
                 <img src="img/naya_bn3.webp" alt="Retrato en blanco y negro con pendientes NAYA" onclick="abrirFoto(this)" class="img-zoom" loading="lazy">
             </div>
+        </section>
+
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>4</strong><span><span class="es">pendientes a partir de un mismo módulo</span><span class="en">earrings built from a single module</span></span></li><li><strong>3D</strong><span><span class="es">resina impresa con acabado plata</span><span class="en">printed resin with silver finish</span></span></li><li><strong><span class="es">Paramétrico</span><span class="en">Parametric</span></strong><span><span class="es">NURBS, SubD y mallas en Rhinoceros</span><span class="en">NURBS, SubD and meshes in Rhinoceros</span></span></li></ul>
         </section>
 
         <!-- SIGUIENTE PROYECTO -->
@@ -1338,6 +1394,11 @@
             <!-- FINAL: la frase con la que acaba el vídeo -->
             <p class="cs-cita cs-cita-final"><span class="es">«Más que un regalo,<br>es un sentimiento.»</span><span class="en">“More than a gift,<br>it's a feeling.”</span></p>
         </div>
+
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>3</strong><span><span class="es">conceptos: retail, escenografía y regalo</span><span class="en">concepts: retail, set design and gift</span></span></li><li><strong>100 %</strong><span><span class="es">materiales recuperados de la propia Maison</span><span class="en">materials recovered from the Maison itself</span></span></li><li><strong><span class="es">Aprobado</span><span class="en">Approved</span></strong><span><span class="es">el concepto, por Parfums Christian Dior Iberia</span><span class="en">the concept, by Parfums Christian Dior Iberia</span></span></li></ul>
+        </section>
 
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('giralia'); return false;">
@@ -1439,6 +1500,11 @@
             </div>
         </section>
 
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>12</strong><span><span class="es">estampados diseñados para la colección</span><span class="en">prints designed for the collection</span></span></li><li><strong>2</strong><span><span class="es">fábricas en Nápoles coordinadas hasta producción</span><span class="en">factories in Naples coordinated through production</span></span></li><li><strong>Top 5</strong><span><span class="es">en Fuera de Serie (Expansión), 2025</span><span class="en">in Fuera de Serie (Expansión), 2025</span></span></li></ul>
+        </section>
+
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('dior'); return false;">
             <span class="cs-sig-texto">
@@ -1468,8 +1534,8 @@
         </div>
 
         <!-- PORTADA -->
-        <header class="cs-hero">
-            <img src="img/soleris_hero.webp" alt="Lámpara SOLERIS encendida, con la luz entre los dos anillos" loading="lazy" decoding="async">
+        <header class="cs-hero cs-hero-diptico">
+            <div class="cs-diptico cs-diptico-uno"><img src="img/portada_soleris.webp" alt="Lámpara SOLERIS encendida, con la luz entre los dos anillos" onclick="abrirFoto(this)" class="img-zoom" decoding="async"></div>
             <div class="cs-hero-texto">
                 <p class="cs-hero-eti"><span class="es">Iluminación · 2025</span><span class="en">Lighting · 2025</span></p>
                 <h1>Soleris</h1>
@@ -1535,6 +1601,11 @@
             <img src="img/soleris_cierre.webp" alt="SOLERIS encendida junto a unos libros sujetos por las dos piezas de roca de su base" onclick="abrirFoto(this)" class="img-zoom" loading="lazy">
         </figure>
 
+
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>4</strong><span><span class="es">técnicas de fabricación: CNC, termoconformado, silicona y cemento</span><span class="en">fabrication techniques: CNC, thermoforming, silicone and concrete</span></span></li><li><strong><span class="es">2 en 1</span><span class="en">2 in 1</span></strong><span><span class="es">lámpara y sujetalibros</span><span class="en">lamp and bookend</span></span></li><li><strong>100 %</strong><span><span class="es">hecha a mano, de los planos al acabado</span><span class="en">handmade, from drawings to finish</span></span></li></ul>
+        </section>
 
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('naya'); return false;">
@@ -1632,6 +1703,11 @@
             </section>
         </div>
 
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>11</strong><span><span class="es">platillos giratorios con luz integrada</span><span class="en">rotating trays with built-in lighting</span></span></li><li><strong>1</strong><span><span class="es">prototipo fabricado por mí, con planos para CNC</span><span class="en">prototype I built, with CNC drawings</span></span></li><li><strong><span class="es">Michelin</span><span class="en">Michelin</span></strong><span><span class="es">restaurante con estrella; propuesta destacada por el chef</span><span class="en">starred restaurant; proposal highlighted by the chef</span></span></li></ul>
+        </section>
+
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('alegriab'); return false;">
             <span class="cs-sig-texto">
@@ -1661,8 +1737,8 @@
         </div>
 
         <!-- PORTADA: el frasco sobre negro, a la derecha -->
-        <header class="cs-hero">
-            <img src="img/se_portada.webp" alt="Frasco de Singular Essence dentro de su estuche abierto" loading="lazy" decoding="async">
+        <header class="cs-hero cs-hero-diptico">
+            <div class="cs-diptico cs-diptico-uno"><img src="img/portada_singular.webp" alt="Frasco de Singular Essence dentro de su estuche abierto" onclick="abrirFoto(this)" class="img-zoom" decoding="async"></div>
             <div class="cs-hero-texto">
                 <p class="cs-hero-eti"><span class="es">Packaging · 2024</span><span class="en">Packaging · 2024</span></p>
                 <h1>Singular Essence</h1>
@@ -1758,8 +1834,13 @@
 
         <!-- CIERRE: la imagen más potente del proyecto -->
         <figure class="cs-cierre">
-            <img src="img/se_cierre.webp" alt="Frasco de Singular Essence sobre un pedestal en una cueva iluminada, con la marca Ambiguous Aura" onclick="abrirFoto(this)" class="img-zoom" loading="lazy">
+            <img src="img/se_portada.webp" alt="Frasco de Singular Essence sobre un pedestal en una cueva iluminada, con la marca Ambiguous Aura" onclick="abrirFoto(this)" class="img-zoom" loading="lazy">
         </figure>
+
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>3</strong><span><span class="es">capas olfativas: salida, corazón y fondo</span><span class="en">scent layers: top, heart and base</span></span></li><li><strong>2</strong><span><span class="es">formatos: 50 ml y 100 ml</span><span class="en">sizes: 50 ml and 100 ml</span></span></li><li><strong><span class="es">Marca</span><span class="en">Brand</span></strong><span><span class="es">identidad completa: símbolo, color, tipografía y lema</span><span class="en">full identity: symbol, colour, type and tagline</span></span></li></ul>
+        </section>
 
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('zentide'); return false;">
@@ -1790,8 +1871,8 @@
         </div>
 
         <!-- PORTADA: las tres botellas al atardecer junto al mar -->
-        <header class="cs-hero">
-            <img src="img/zt_hero.webp" alt="Las tres botellas de ZenTide sobre una mesa al atardecer, junto al mar" loading="lazy" decoding="async">
+        <header class="cs-hero cs-hero-diptico">
+            <div class="cs-diptico cs-diptico-uno"><img src="img/portada_zentide.webp" alt="Las tres botellas de ZenTide sobre una mesa al atardecer, junto al mar" onclick="abrirFoto(this)" class="img-zoom" decoding="async"></div>
             <div class="cs-hero-texto">
                 <p class="cs-hero-eti"><span class="es">Packaging · 2023</span><span class="en">Packaging · 2023</span></p>
                 <h1>ZenTide</h1>
@@ -1883,6 +1964,11 @@
             <img src="img/zt_cierre.webp" alt="Las tres botellas de ZenTide, rosado, tinto y blanco, entre salpicaduras de agua" onclick="abrirFoto(this)" class="img-zoom" loading="lazy">
         </figure>
 
+        <section class="cs-impacto">
+            <p class="cs-impacto-eti"><span class="es">Resultado</span><span class="en">Outcome</span></p>
+            <ul><li><strong>3</strong><span><span class="es">vidrios para tres vinos: tinto, blanco y rosado</span><span class="en">glass colours for three wines: red, white and rosé</span></span></li><li><strong>2</strong><span><span class="es">acabados de etiqueta: metalizado y papel texturizado</span><span class="en">label finishes: metallic and textured paper</span></span></li><li><strong><span class="es">Ondas</span><span class="en">Waves</span></strong><span><span class="es">en relieve: cuerpo, mente y espíritu</span><span class="en">in relief: body, mind and spirit</span></span></li></ul>
+        </section>
+
         <!-- SIGUIENTE PROYECTO -->
         <a href="#" class="cs-siguiente" onclick="mostrarSeccion('ondara'); return false;">
             <span class="cs-sig-texto">
@@ -1920,6 +2006,7 @@
                         <li><a href="https://www.instagram.com/alteak_designs_/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg><span>Instagram</span></a></li>
                         <li><a href="https://www.behance.net/alteakdesigns" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8.3 11.4c.9-.45 1.45-1.2 1.45-2.3 0-2.1-1.55-2.75-3.4-2.75H.9v11.2h5.6c2.1 0 3.95-1 3.95-3.3 0-1.4-.7-2.5-2.15-2.85zM3.35 8.25h2.4c.95 0 1.65.3 1.65 1.3 0 .95-.65 1.35-1.55 1.35h-2.5V8.25zm2.65 7.3H3.35v-3.1h2.75c1.15 0 1.85.5 1.85 1.65 0 1.15-.85 1.45-1.95 1.45zM15.4 7.1h5.1v1.25h-5.1zM18 9.6c-2.55 0-4.25 1.85-4.25 4.3 0 2.5 1.6 4.3 4.25 4.3 2 0 3.3-.9 3.9-2.85h-2.05c-.2.75-1.05 1.15-1.8 1.15-1.4 0-2.1-.85-2.1-2.25h6.05c.1-2.75-1.4-4.65-4-4.65zm-2 3.55c.1-1.05.75-1.75 1.9-1.75 1.15 0 1.7.75 1.8 1.75H16z"/></svg><span>Behance</span></a></li>
                     </ul>
+                    <p class="ct-disponible"><span class="ct-punto"></span><span class="es">Disponible para incorporación en Madrid o en remoto</span><span class="en">Available to join in Madrid or remotely</span></p>
                     <p class="ct-lugar"><span class="es">Madrid, España</span><span class="en">Madrid, Spain</span></p>
                     <div class="ab-acciones">
                         <a href="docs/CV_Nicolle_Lesmes_Producto_Diseñadora.pdf" target="_blank" class="ab-btn es">Descargar CV</a>

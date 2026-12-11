@@ -3394,3 +3394,47 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .cs-par-giralia img { aspect-ratio: 4/5; }
 .cs-par-dior-caja { margin: 0 0 120px 0; }
 .cs-par-dior-caja img { aspect-ratio: 4/5; }
+
+/* ===== Revisión profesional (dic 2026) ===== */
+/* Vídeo dentro del marco de portada */
+.cs-hero-diptico .cs-diptico-uno video { width: 100%; aspect-ratio: 1.6/1; object-fit: cover; display: block; position: static; }
+
+/* Resultado: tres cifras al final de cada caso */
+.cs-impacto { width: calc(min(1200px, 100%) - 10%); margin: 110px auto 0 auto; border-top: 1px solid #2a2a2a; padding-top: 22px; }
+.cs-impacto-eti { color: #949494; font-size: 0.72rem; letter-spacing: 2.5px; text-transform: uppercase; margin: 0 0 26px 0; }
+.cs-impacto ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.cs-impacto strong { display: block; font-family: "Bodoni Moda", Georgia, serif; font-weight: 400; font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 1; margin-bottom: 12px; color: #fff; }
+.cs-impacto li > span { color: #aaa; font-size: 0.92rem; line-height: 1.5; display: block; max-width: 300px; }
+.cs-impacto + .cs-siguiente { margin-top: 70px; }
+@media (max-width: 760px) { .cs-impacto ul { grid-template-columns: 1fr; gap: 26px; } .cs-impacto { margin-top: 70px; } }
+
+/* Trabajos destacados en Sobre mí */
+.ab-dest { margin: 10px 0 70px 0; }
+.ab-dest-cab { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; border-top: 1px solid #2a2a2a; padding-top: 18px; margin-bottom: 22px; }
+.ab-dest-cab h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); font-weight: 300; margin: 0; }
+.ab-dest-cab a { color: #aaa; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; }
+.ab-dest-cab a:hover { color: #fff; }
+.ab-dest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.ab-dest-item { color: #fff; text-decoration: none; display: flex; flex-direction: column; gap: 6px; }
+.ab-dest-item img { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; margin-bottom: 10px; transition: opacity .3s ease; }
+.ab-dest-item:hover img { opacity: 0.85; }
+.ab-dest-eti { color: #e8d9b5; font-size: 0.68rem; letter-spacing: 1.5px; text-transform: uppercase; }
+.ab-dest-item strong { font-family: "Bodoni Moda", Georgia, serif; font-weight: 400; font-size: 1.6rem; line-height: 1.1; }
+.ab-dest-desc { color: #aaa; font-size: 0.88rem; }
+@media (max-width: 760px) { .ab-dest-grid { grid-template-columns: 1fr; gap: 30px; } .ab-dest-item img { aspect-ratio: 4/3; } }
+
+/* Marcas */
+.ab-marcas { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a; padding: 22px 0; margin: 0 0 70px 0; }
+.ab-marcas p { color: #7a7a7a; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; margin: 0; }
+.ab-marcas ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px 34px; }
+.ab-marcas li { font-family: "Bodoni Moda", Georgia, serif; color: #cfcfcf; font-size: 1.15rem; letter-spacing: 0.5px; }
+
+/* Disponibilidad */
+.ct-disponible { display: flex; align-items: center; gap: 10px; color: #ddd; font-size: 0.9rem; margin: 18px 0 6px 0; }
+.ct-punto { width: 8px; height: 8px; border-radius: 50%; background: #6fcf7f; box-shadow: 0 0 0 4px rgba(111,207,127,0.15); flex: 0 0 auto; }
+
+/* Tipografía de lujo en los títulos grandes */
+.seccion .cs-hero h1, .gal-cab h1, .ab-intro h1, .ct h1, .pf h1, .mt-sum-texto strong {
+    font-family: "Bodoni Moda", Georgia, serif; font-weight: 400; letter-spacing: -0.01em; }
+.contenedor-galeria .info-overlay h3 { letter-spacing: 2px; }
+#contacto h1, #portafolio h1 { font-family: "Bodoni Moda", Georgia, serif; font-weight: 400; letter-spacing: -0.01em; }
