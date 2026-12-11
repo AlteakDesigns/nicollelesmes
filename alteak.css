@@ -3457,3 +3457,29 @@ h1, h2, h3, h4, h5,
 /* Texto: Jost algo más grande que la letra anterior, para la misma lectura */
 .cs-texto p, .ab-texto > p, .cs-datos dd { font-size: 1.06rem; }
 .ab-lead { font-weight: 400; }
+
+/* ===== Legibilidad (dic 2026): Bodoni solo en títulos grandes; Jost más firme, más claro y con más aire ===== */
+body { font-weight: 400; }
+/* Subtítulos, frases y fichas en Jost (la serif fina se pierde en tamaños medianos) */
+h2, h3, h4, h5, .cs-frase, .mt-indice a, .gal-metodo-texto strong, .cs-premio h2 {
+    font-family: 'Jost', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; }
+h2, h3 { font-weight: 400; }
+h4, h5 { font-weight: 500; }
+.cs-frase { font-weight: 300; line-height: 1.35; color: #f2f2f2; }
+/* La serif se queda en lo grande: títulos de página y de proyecto, cifras, nombres destacados y marcas */
+h1, .ab-mini strong, .cs-cifras strong, .cs-impacto strong, .ab-dest-item strong, .ab-marcas li,
+.mt-sum-texto strong, .cs-sig-texto strong, .mt-color2 h5, .mt-color-texto h4, .mt-cierre {
+    font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; }
+/* Texto de lectura: más claro y con más interlineado */
+.cs-texto p, .ab-texto > p:not(.ab-eyebrow), .cs-datos dd, .cs-premio p, .mt-color2 p, .mt-insights2 p, .mt-ficha2 dd,
+.cs-impacto li > span, .ab-dest-desc, .mt-sum-desc, .mt-nota, .metodo-pasos li, .cs-nota, .cs-nota-ia, .pf-intro p, .ct-grid p,
+.amma-funcion p, .cs-proceso-lista p, .cs-lista li, .ab-t-rol, .ab-t-lado p {
+    color: #d4d4d4; line-height: 1.7; }
+.ab-lead { color: #f2f2f2; }
+/* Etiquetas pequeñas en mayúsculas: algo más claras */
+.ab-eyebrow, .cs-hero-eti, .cs-impacto-eti, .cs-datos dt, .cs-pieza-num, .mt-sum-eti, .ab-marcas p, .metodo-lamina figcaption,
+.jrow figcaption, .mt-leyenda li, .mt-ficha2 dt, .cs-banda-pie, .ab-tags-tit { color: #a8a8a8; }
+@media (max-width: 760px) {
+    .cs-texto p, .ab-texto > p:not(.ab-eyebrow), .cs-datos dd, .cs-premio p, .mt-insights2 p, .cs-impacto li > span, .ab-dest-desc { font-size: 1.06rem; }
+    .cs-frase { font-size: 1.5rem; }
+}
