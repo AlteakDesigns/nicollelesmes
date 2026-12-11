@@ -3044,3 +3044,107 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .ct-form .ct-enviar:disabled { opacity: 0.6; cursor: default; }
 .ct-nota.ct-ok { color: #9fd3a8; }
 .ct-nota.ct-error { color: #e0a39a; }
+
+/* ===== Actualización diciembre 2026: premio LIT, AlegríaB y Tierra Radiante ===== */
+.ab-tags-grupos { grid-template-columns: 1.1fr 1.4fr 0.8fr; }
+@media (max-width: 900px) { .ab-tags-grupos { grid-template-columns: 1fr; gap: 22px; } }
+
+/* Etiqueta dorada sobre el título de la portada */
+.cs-hero .cs-hero-premio { display: inline-block; color: #e8d9b5; border: 1px solid #5a4f36; border-radius: 20px; padding: 5px 12px;
+    font-size: 0.72rem; letter-spacing: 1px; text-transform: uppercase; margin: 0 0 16px 0; background: rgba(0,0,0,0.35); }
+.cs-hero-ondara { background: #2f2f2f; }
+.cs-hero-ondara img { width: 34%; object-position: 50% 45%; }
+
+/* Bloque del premio */
+.cs-premio { display: grid; grid-template-columns: 260px 1fr; gap: 36px; align-items: center; padding: 28px; margin: 0 0 80px 0;
+    background: #181818; border: 1px solid #2a2a2a; }
+.cs-premio img { width: 100%; height: auto; display: block; background: #fff; }
+.cs-premio-eti { color: #e8d9b5; font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 8px 0; }
+.cs-premio h2 { font-size: clamp(1.3rem, 2.4vw, 1.8rem); font-weight: 300; margin: 0 0 10px 0; line-height: 1.2; }
+.cs-premio p:last-child { color: #b0b0b0; margin: 0; line-height: 1.6; }
+@media (max-width: 700px) { .cs-premio { grid-template-columns: 1fr; gap: 20px; padding: 22px; } .cs-premio img { max-width: 240px; } }
+
+/* Ambientes: una grande y cuatro pequeñas */
+.cs-ambientes-bloque { margin: 100px 0 110px 0; }
+.cs-ambientes-bloque h2 { font-weight: 300; margin-bottom: 28px; }
+.cs-ambientes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+.cs-ambientes figure { margin: 0; }
+.cs-ambientes img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.cs-ambientes .cs-amb-1 { grid-column: 1 / -1; }
+.cs-ambientes figcaption { color: #999; font-size: 0.85rem; margin-top: 8px; }
+@media (max-width: 900px) { .cs-ambientes { grid-template-columns: 1fr 1fr; } }
+
+/* Vídeo vertical con botón de sonido */
+.cs-video-sonido { position: relative; }
+.cs-video-sonido .btn-sonido { right: 14px; bottom: 14px; }
+.cs-fila-video { margin-bottom: 100px; }
+
+/* Galerías de fotos con pie */
+.cs-galeria-1, .cs-galeria-2 { display: grid; gap: 12px; margin: 0 0 24px 0; }
+.cs-galeria-2 { grid-template-columns: 1fr 1fr; }
+.cs-galeria-1 figure, .cs-galeria-2 figure { margin: 0; }
+.cs-galeria-1 img, .cs-galeria-2 img { width: 100%; height: auto; display: block; }
+.cs-galeria-alta img { aspect-ratio: 3/4; object-fit: cover; }
+.cs-galeria-1 figcaption, .cs-galeria-2 figcaption, .tr-lamina figcaption { color: #999; font-size: 0.85rem; margin-top: 8px; }
+@media (max-width: 700px) { .cs-galeria-2 { grid-template-columns: 1fr; } }
+.cs-pieza-num { color: #949494; font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 10px 0; }
+#alegriab .cs-dos-col { margin-top: 90px; }
+#alegriab .cs-nota-ia { margin-bottom: 40px; }
+
+/* Galería: etiqueta del premio y enlace a "Cómo trabajo" */
+.gal-premio { display: inline-block; color: #e8d9b5; border: 1px solid #5a4f36; background: rgba(0,0,0,0.55); border-radius: 20px;
+    padding: 3px 10px; font-size: 0.65rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+.gal-metodo { width: calc(min(1200px, 100%) - 10%); margin: 50px auto 40px auto; display: grid; grid-template-columns: 7fr 5fr;
+    background: #181818; border: 1px solid #262626; color: #fff; text-decoration: none; overflow: hidden; transition: border-color 0.3s ease; }
+.gal-metodo:hover { border-color: #555; }
+.gal-metodo img { width: 100%; height: 100%; aspect-ratio: 16/8; object-fit: cover; display: block; background: #fff; }
+.gal-metodo-texto { display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 36px; }
+.gal-metodo-texto strong { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 300; line-height: 1.05; }
+.gal-metodo .cs-sig-disc { display: block; color: #aaa; font-size: 0.9rem; line-height: 1.5; }
+.gal-metodo:hover .cs-sig-ir { transform: translateX(8px); }
+@media (max-width: 900px) { .gal-metodo { grid-template-columns: 1fr; } .gal-metodo-texto { padding: 24px 22px; } }
+
+/* Tierra Radiante */
+.tr-metodo { margin: 0 0 90px 0; }
+.tr-metodo h2 { font-weight: 300; margin-bottom: 24px; }
+.tr-metodo ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; counter-reset: paso; }
+.tr-metodo li { counter-increment: paso; border-top: 1px solid #2c2c2c; padding-top: 16px; color: #b0b0b0; font-size: 0.95rem; line-height: 1.6; }
+.tr-metodo li::before { content: "0" counter(paso); display: block; color: #7a7a7a; font-size: 1.6rem; font-weight: 300; margin-bottom: 6px; }
+.tr-metodo li strong { display: block; color: #fff; font-weight: 400; margin-bottom: 6px; }
+@media (max-width: 900px) { .tr-metodo ol { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .tr-metodo ol { grid-template-columns: 1fr; } }
+.tr-paletas { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 0 0 110px 0; }
+.tr-paletas h3 { font-weight: 300; font-size: 1.5rem; margin: 0 0 18px 0; }
+.tr-paleta { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.tr-paleta li { color: #aaa; font-size: 0.72rem; line-height: 1.3; }
+.tr-paleta li span { display: block; aspect-ratio: 1/1.2; margin-bottom: 8px; }
+@media (max-width: 760px) { .tr-paletas { grid-template-columns: 1fr; } }
+.tr-linea { margin: 0 0 120px 0; }
+.tr-linea-cab { display: grid; grid-template-columns: 4fr 7fr; gap: 40px; align-items: end; margin-bottom: 28px; }
+.tr-linea-cab .cs-pieza-num { grid-column: 1 / -1; margin: 0; }
+.tr-linea-cab h2 { font-weight: 300; font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin: 0; line-height: 1.05; }
+.tr-ficha { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; margin: 0; }
+.tr-ficha div { border-top: 1px solid #2c2c2c; padding-top: 8px; }
+.tr-ficha dt { color: #7a7a7a; font-size: 0.7rem; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 4px; }
+.tr-ficha dd { margin: 0; color: #ccc; font-size: 0.92rem; line-height: 1.45; }
+@media (max-width: 900px) { .tr-linea-cab { grid-template-columns: 1fr; gap: 18px; } }
+@media (max-width: 520px) { .tr-ficha { grid-template-columns: 1fr; } }
+.tr-lamina { margin: 0 0 12px 0; }
+.tr-lamina img { width: 100%; height: auto; display: block; background: #fff; }
+.tr-coleccion h2 { font-weight: 300; margin-bottom: 24px; }
+.tr-coleccion .cs-banda-fotos { display: grid; }
+.tr-coleccion { margin-bottom: 60px; }
+/* Tierra Radiante: foto apaisada a la derecha, fundida con el negro, para que el título no tape el broche */
+.cs-hero-tr img { position: absolute; top: 0; right: 0; width: 50%; height: 100%; object-fit: cover; object-position: 50% 30%;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 30%); mask-image: linear-gradient(to right, transparent 0, #000 30%); }
+.cs-hero-tr::after { display: none; }
+@media (max-width: 900px) { .cs-hero-tr { aspect-ratio: 4/5; } .cs-hero-tr img { width: 100%; -webkit-mask-image: linear-gradient(to top, transparent 0, #000 45%); mask-image: linear-gradient(to top, transparent 0, #000 45%); object-position: 50% 0%; } }
+@media (max-width: 700px) { #alegriab .cs-galeria-2 { grid-template-columns: 1fr !important; } }
+@media (max-width: 900px) {
+    .cs-hero-ondara img { width: 48%; }
+    .cs-hero .cs-hero-premio { font-size: 0.6rem; padding: 4px 9px; margin-bottom: 10px; max-width: 70%; }
+    .cs-hero-tr { aspect-ratio: auto; background: none; }
+    .cs-hero-tr img { position: static; width: 100%; height: auto; aspect-ratio: 16/10; object-position: 50% 30%; -webkit-mask-image: none; mask-image: none; }
+    .cs-hero-tr .cs-hero-texto { position: static; padding: 22px 0 0 0; }
+}
+@media (max-width: 900px) { .cs-hero-ondara img { -webkit-mask-image: linear-gradient(to right, transparent 0, #000 30%); mask-image: linear-gradient(to right, transparent 0, #000 30%); } }
