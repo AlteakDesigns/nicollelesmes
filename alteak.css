@@ -3307,3 +3307,4 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .mt-paleta li { white-space: nowrap; }
 .seccion .cs-hero { margin-top: 10px; }
 .detalle-nav + .cs-hero { margin-top: 26px; }
+.cs-nota { color: #949494; font-size: 0.85rem; margin: 8px 0 40px 0; }
