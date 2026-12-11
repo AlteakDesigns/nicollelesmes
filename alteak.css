@@ -3483,3 +3483,7 @@ h1, .ab-mini strong, .cs-cifras strong, .cs-impacto strong, .ab-dest-item strong
     .cs-texto p, .ab-texto > p:not(.ab-eyebrow), .cs-datos dd, .cs-premio p, .mt-insights2 p, .cs-impacto li > span, .ab-dest-desc { font-size: 1.06rem; }
     .cs-frase { font-size: 1.5rem; }
 }
+/* Bodoni con trazos finos más gruesos (tamaño óptico de texto) para que se lea bien en pantalla, sobre todo en móvil */
+h1, .ab-mini strong, .cs-cifras strong, .cs-impacto strong, .ab-dest-item strong, .ab-marcas li,
+.mt-sum-texto strong, .cs-sig-texto strong, .mt-color2 h5, .mt-color-texto h4, .mt-cierre {
+    font-weight: 500; font-variation-settings: 'opsz' 11; }
